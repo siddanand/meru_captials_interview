@@ -1,0 +1,17 @@
+{
+  "name": "meru-capitals",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "stock_selection": "node ./helpers/stock_selection.js",
+    "intraday_ema_rsi": "node ./strategies/intraday_ema_rsi.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parser": "^3.2.0"
+  }
+}
